@@ -48,7 +48,7 @@
   "devDependencies": {
     "@lit/react": "^1.0.0",
     "typescript": "^5.4.0",
-    "rimraf": "^5.0.0",
+    "rimraf": "^6.1.4",
     "vitest": "^4.1.11",
     "jsdom": "^24.0.0",
     "@storybook/web-components-vite": "^10.6.0",
