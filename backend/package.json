@@ -77,7 +77,7 @@
     "jsforce": "^3.10.8",
     "kafkajs": "^2.2.4",
     "keycloak-connect": "^26.1.1",
-    "mammoth": "^1.11.0",
+    "mammoth": "^1.12.3",
     "minio": "^8.0.6",
     "mongodb": "^6.3.0",
     "multer": "^2.0.2",
