@@ -82,7 +82,7 @@
     "mongodb": "^6.3.0",
     "multer": "^2.0.2",
     "multiformats": "^13.4.2",
-    "mysql2": "^3.16.0",
+    "mysql2": "^3.25.0",
     "neo4j-driver": "^5.15.0",
     "node-fetch": "^2.7.0",
     "nodemailer": "^10.1.1",
